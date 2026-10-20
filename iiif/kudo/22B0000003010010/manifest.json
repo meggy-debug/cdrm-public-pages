@@ -1,0 +1,56 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://raw.githubusercontent.com/meggy-debug/cdrm-public-pages/research/metom-kudo-0010-manifest-20261020/iiif/kudo/22B0000003010010/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "士族卒族名員録：第0010画像（工藤家史料調査・Metom入力用）",
+  "attribution": "原画像：国文学研究資料館（陸奥国弘前津軽家文書、22B/00003-001）",
+  "description": "原画像を複製せず、所蔵機関が公開するJPEGを参照した調査用マニフェスト。未確定翻刻や個人情報は含まない。",
+  "metadata": [
+    {
+      "label": "請求記号",
+      "value": "22B/00003-001"
+    },
+    {
+      "label": "原画像番号",
+      "value": "22B0000003010010.jpg"
+    }
+  ],
+  "seeAlso": [
+    {
+      "@id": "https://archives.nijl.ac.jp/G000000200300/data/01913",
+      "format": "text/html",
+      "label": "公式書誌・原画像一覧"
+    }
+  ],
+  "sequences": [
+    {
+      "@id": "https://raw.githubusercontent.com/meggy-debug/cdrm-public-pages/research/metom-kudo-0010-manifest-20261020/iiif/kudo/22B0000003010010/manifest.json#sequence-1",
+      "@type": "sc:Sequence",
+      "label": "原画像",
+      "canvases": [
+        {
+          "@id": "https://raw.githubusercontent.com/meggy-debug/cdrm-public-pages/research/metom-kudo-0010-manifest-20261020/iiif/kudo/22B0000003010010/manifest.json#canvas-0010",
+          "@type": "sc:Canvas",
+          "label": "画像0010",
+          "width": 1920,
+          "height": 1369,
+          "images": [
+            {
+              "@id": "https://raw.githubusercontent.com/meggy-debug/cdrm-public-pages/research/metom-kudo-0010-manifest-20261020/iiif/kudo/22B0000003010010/manifest.json#painting",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://raw.githubusercontent.com/meggy-debug/cdrm-public-pages/research/metom-kudo-0010-manifest-20261020/iiif/kudo/22B0000003010010/manifest.json#canvas-0010",
+              "resource": {
+                "@id": "https://base5.nijl.ac.jp/~archicol/img/22B/22B0000003010010.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1920,
+                "height": 1369
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
